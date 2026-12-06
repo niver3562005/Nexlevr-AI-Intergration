@@ -1,0 +1,7 @@
+sku,name,category,price_usd,stock_qty,reorder_threshold,warehouse,supplier,description
+FC-NODE-01,FieldCast Edge Weather Sensor,Hardware,249.00,42,15,Chicago-DC,Vaisala OEM,Solar-assisted ultrasonic micro-weather station for field demo trailers.
+FC-CASE-02,Rugged Field Kit Enclosure,Accessories,79.50,8,12,Seattle-DC,Pelican Pro,IP67 weatherproof transit case for enterprise sales demo hardware.
+FC-LIC-03,Territory Telemetry Seat (Annual),Software,480.00,999,50,Cloud-US,FieldCast Cloud,Annual per-rep license for live territory weather risk & calendar sync.
+FC-GATE-04,LoRaWAN Field Relay Gateway,Hardware,389.00,19,10,London-EMEA,Kerlink EU,Long-range telemetry bridge for off-grid agricultural sales sites.
+FC-CAL-05,Precision Barometer Calibration Pack,Accessories,125.00,0,10,Austin-DC,Sensirion Labs,ISO-traceable annual sensor calibration kit for field engineers.
+FC-LIC-06,Enterprise Webhook Dispatch Add-on,Software,1200.00,999,20,Cloud-Global,FieldCast Cloud,Automated Slack/Discord/CRM dispatch alerts for severe territory weather.

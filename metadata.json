@@ -1,0 +1,6 @@
+{
+  "name": "FieldCast API Studio",
+  "description": "Real-time public weather API monitoring system for remote sales teams with a Postman-compatible request runner, response documentation, and collection publisher.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
